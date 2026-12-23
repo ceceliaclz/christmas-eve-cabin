@@ -1,0 +1,7 @@
+# 平安夜小屋
+
+一个 3D 的平安夜互动小游戏。打开 `index.html` 就能玩，每位访客的彩蛋组合都不同。
+
+- 3D 渲染：three.js r128（MIT）
+- 字体：站酷快乐体 ZCOOL KuaiLe（SIL OFL 1.1，见 FONT-LICENSE.txt），只嵌入了用到的字
+- 猫的呼噜声：来自 Moodist 项目收录的录音（CC0 / Pixabay 许可）
